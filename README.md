@@ -6,7 +6,7 @@ V18 segments 10 organs and five lesion classes from text prompts and multi-seque
 
 ## AT1 reference metrics
 
-These macro averages summarize the [archived AT1 per-label validation scores](results/at1_per_label.csv) for the **95,000-iteration checkpoint**. They cover the ten organ and five lesion classes defined in [labels.py](v18_at1/labels.py).
+These macro averages summarize the [archived AT1 per-label  scores](results/at1_per_label.csv) for the **95,000-iteration checkpoint**. They cover the ten organ and five lesion classes defined in [labels.py](v18_at1/labels.py).
 
 | Organ macro Dice | Lesion macro Dice | Balanced Dice |
 |---:|---:|---:|
