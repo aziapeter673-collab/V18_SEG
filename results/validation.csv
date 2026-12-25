@@ -1,0 +1,2 @@
+policy,source,organ_classes,lesion_classes,organ_macro_dice,lesion_macro_dice,balanced_dice
+AT1,archived_per_label_means,10,5,0.9009935565107166,0.8206190241505014,0.860806290330609
